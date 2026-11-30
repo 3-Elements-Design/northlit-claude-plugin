@@ -49,7 +49,7 @@ free trial credits.
 | `/northlit:prototype` | Build a direction into a working HTML prototype and iterate on it. |
 | `/northlit:video` | Animate an image into a video clip. |
 | `/northlit:3d <what to model>` | Build a 3D model or scene — three.js rendered server-side; turn it, re-light it, export the GLB. |
-| `/northlit:apparel-3d <garment views>` | A garment as a production 3D model — Northlit generates once (Hunyuan v3.1 Pro), Blender on your machine finishes it true to the image (panel UVs + baked texture) or clean for a configurator (separate recolourable pieces). |
+| `/northlit:apparel-3d <garment views>` | A garment as a production 3D model — Northlit generates once, Blender on your machine finishes it true to the image (panel UVs + baked texture) or clean for a configurator (separate recolourable pieces). |
 | `/northlit:brand` | Read your brand DNA and design on-brand. |
 | `/northlit:status` | Your plan, remaining credits, and recent work. |
 
@@ -182,7 +182,7 @@ and refusals carry an upgrade path instead of failing silently.
 - `preview_motion` — Stills of a motion-graphics composition you wrote, seeked like the renderer, on a contact sheet — over a backdrop; checks the render contract.
 - `render_motion` — **billable** — Render your motion-graphics composition to a clip — opaque mp4, or a transparent webm overlay; lands via check_clip.
 - `generate_3d` — **billable** — Turn a mock (or 1-4 hosted views) into a 3D GLB, any registry 3D model; LowPoly quads also return an OBJ.
-- `retexture_3d` — **billable** — Paint a new texture onto an existing mesh from a reference image (TRELLIS.2) — re-unwraps it.
+- `retexture_3d` — **billable** — Paint a new texture onto an existing mesh from a reference image — re-unwraps it.
 - `create_scene` — Start a three.js scene as a card — empty stage, your module, or an imported GLB — rendered server-side to a contact sheet.
 - `read_scene` — A scene's head revision: module source, object graph, assets, revisions, contact sheet.
 - `edit_scene` — Commit the next revision of a scene from a resubmitted module; renders a contact sheet; stale revisions are refused.
